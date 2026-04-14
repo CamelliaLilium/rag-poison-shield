@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/dist/
+.vite/
+
+# Data (regenerated at runtime)
+data/chromadb/
+data/reports/
+data/social_posts/
+data/poison_samples/
+
+# Output
+figures/
+report/
+
+# Runtime
+*.log
+.log_*
+.pid_*
+
+# IDE & tools
+.claude/
+.idea/
+.vscode/
+
+# Course materials (not part of the system)
+docs/requirements/
+*.pdf
